@@ -70,6 +70,17 @@
 
 </details>
 
+### 📊 GitHub Profile · 开发者画像
+
+<p align="center">
+  <a href="https://ghfind.com/u/wenninghan?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/wenninghan?theme=dark" />
+      <img src="https://ghfind.com/api/card/mini/wenninghan?theme=light" alt="GitHub Roast 评分卡" width="440" />
+    </picture>
+  </a>
+</p>
+
 ---
 
 <p align="center">
