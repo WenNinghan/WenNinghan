@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="148" viewBox="0 0 440 158">
+  <rect x="3.0" y="4.5" width="434.0" height="149.0" rx="12" fill="#f7fdfa" stroke="#ccebd9" stroke-width="1.25"/>
+  <text x="20.0" y="35.5" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="15.2" font-weight="700">AIQuotaBar</text>
+  <rect x="262.0" y="19.5" width="159" height="21.5" rx="6" fill="#d1fae5"/>
+  <text x="341.5" y="34.0" text-anchor="middle" fill="#065f46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei UI', monospace" font-size="10.8" font-weight="600">~180 KB · Native Win11</text>
+  <text x="20.0" y="65.0" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">无框直融 Windows 任务栏的 AI 额度与 Token 燃烧监视器；</text>
+  <text x="20.0" y="85.5" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">自动探测 Claude Code / Codex / Antigravity / CC-Switch，</text>
+  <text x="20.0" y="106.0" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">瓶颈优先 5h/7d 节奏预警、30 天 ROI 与一键战报卡。</text>
+  <line x1="20.0" y1="121" x2="420.0" y2="121" stroke="#ccebd9" stroke-width="0.85" stroke-opacity="0.85"/>
+  <text x="20.0" y="140.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei UI', monospace" font-size="11.3">
+    <tspan fill="#047857" font-weight="600">[C# / WPF · Zero Electron]</tspan>
+    <tspan fill="#64748b">  ·  100% Local · EN/中</tspan>
+  </text>
+</svg>
