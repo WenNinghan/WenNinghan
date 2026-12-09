@@ -2,7 +2,7 @@
   <rect x="3.0" y="4.5" width="434.0" height="149.0" rx="12" fill="#101d1c" stroke="#1f463d" stroke-width="1.25"/>
   <text x="20.0" y="35.5" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="15.2" font-weight="700">AIQuotaBar</text>
   <rect x="262.0" y="19.5" width="159" height="21.5" rx="6" fill="#133329"/>
-  <text x="341.5" y="34.0" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei UI', monospace" font-size="10.8" font-weight="600">~180 KB · Native Win11</text>
+  <text x="341.5" y="34.0" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei UI', monospace" font-size="10.8" font-weight="600">~198 KB · Native Win11</text>
   <text x="20.0" y="65.0" fill="#d8dee9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">无框直融 Windows 任务栏的 AI 额度与 Token 燃烧监视器；</text>
   <text x="20.0" y="85.5" fill="#d8dee9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">自动探测 Claude Code / Codex / Antigravity / CC-Switch，</text>
   <text x="20.0" y="106.0" fill="#d8dee9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="12.6">瓶颈优先 5h/7d 节奏预警、30 天 ROI 与一键战报卡。</text>
